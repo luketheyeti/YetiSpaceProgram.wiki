@@ -35,6 +35,17 @@
 
 ##Adaptors
 
+2-1
+2-Hex
+2-2
+2-2R
+
+Hex-Ahex
+Hex-Thull
+
+Ahex-Pnt
+Hex-Pnt
+
 
 ##Engine Mounts
 Engine mounts generate electricity and can hold several engines of multiple sizes.
@@ -45,11 +56,12 @@ Engine mounts generate electricity and can hold several engines of multiple size
 
 *Thull
 
-*1x1
+
+*Pnt
 
 *2x1
 
-*Pnt
+*1x1
 
 ##Engines
 Powerful new engines that produce and consume a lot of electricity. Run on a variety of fuels at a variety of performance levels. As you can imagine, they get pretty hot.
@@ -69,7 +81,6 @@ Powerful new engines that produce and consume a lot of electricity. Run on a var
 ##Generators
 Just the generator without the engine mount. Relatively efficient for it's weight!
 
-*1x1
 
 ##RCS Blocks
 
