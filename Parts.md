@@ -35,17 +35,7 @@
 
 ##Adaptors
 
-2-1
-2-Hex
-2-2
-2-2R
-
-Hex-Ahex
-Hex-Thull
-
-Ahex-Pnt
-Hex-Pnt
-
+![](http://i.imgur.com/kk32mJF.jpg)
 
 ##Engine Mounts
 Engine mounts generate electricity and can hold several engines of multiple sizes.
@@ -55,7 +45,6 @@ Engine mounts generate electricity and can hold several engines of multiple size
 *Ahex
 
 *Thull
-
 
 *Pnt
 
@@ -81,6 +70,7 @@ Powerful new engines that produce and consume a lot of electricity. Run on a var
 ##Generators
 Just the generator without the engine mount. Relatively efficient for it's weight!
 
+-S1
 
 ##RCS Blocks
 
@@ -121,5 +111,23 @@ Most aux storage units store both electric charge and monopropellant.
 *Pnt
 
 ##Communication
+Several different models to be integrated with the 1.1 antenna changes.
+
+-Dish
+
+-Scanning
+
+-Antenna Tower
+
+-Ball
+
+-Dome
 
 ##Radiator
+Several big radiators in different shapes
+
+-S1
+
+-S2
+
+-S3
