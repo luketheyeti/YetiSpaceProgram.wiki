@@ -2,6 +2,9 @@
 
 ##Command pods
 
+Command pods will carry several kerbals in control of the craft and have several seats for auxilary personnel as well.
+Pods will store a decent amount of electricity and have a decent sized reaction wheel.
+
 *Hex
 
 *Ahex
@@ -20,6 +23,12 @@
 
 
 ##Hull Sections
+Hull Sections will come in 3 lengths each and several configurations:
+-LFO
+-LF
+-Crew
+-Cargo Bay
+-Science Bay
 
 *Hex
 
@@ -41,29 +50,45 @@
 Engine mounts generate electricity and can hold several engines of multiple sizes.
 
 *Hex
+2x2.5m
+2x1.25m
 
 *Ahex
+1x2.5m
+1x1.25m
 
 *Thull
+2x2.5m
+5x1.25m
 
 *Pnt
+1x2.5m
+2x1.25m
 
 *2x1
+2x2.5m
+2x1.25m
 
 *1x1
+1x2.5m
 
 ##Engines
 Powerful new engines that produce and consume a lot of electricity. Run on a variety of fuels at a variety of performance levels. As you can imagine, they get pretty hot.
 
 *Hex
 
+
 *Ahex
+
 
 *Thull
 
+
 *1x1
 
+
 *2x1
+
 
 *Pnt
 
@@ -71,6 +96,7 @@ Powerful new engines that produce and consume a lot of electricity. Run on a var
 Just the generator without the engine mount. Relatively efficient for it's weight!
 
 -S1
+
 
 ##RCS Blocks
 
@@ -81,7 +107,6 @@ Just the generator without the engine mount. Relatively efficient for it's weigh
 ##Control
 Giant control wheels to try and control your humongus spaceships. The giant spinning rings also act as a huge storage for electricity via kinetic energy. Neat!
 Some models also store Monoprepellant, if you're into that sort of thing.
-
 
 *Hex
 
@@ -96,7 +121,7 @@ Some models also store Monoprepellant, if you're into that sort of thing.
 *Pnt
 
 ##Battery
-Most aux storage units store both electric charge and monopropellant.
+Most aux storage units store both electric charge and monopropellant. Some also have small cargo bays!
 
 *Hex
 
@@ -124,10 +149,10 @@ Several different models to be integrated with the 1.1 antenna changes.
 -Dome
 
 ##Radiator
-Several big radiators in different shapes
+Several big radiators in different shapes. Radial models and inline models (like CPU heatsinks)
 
--S1
+-S1R
 
--S2
+-S2R
 
 -S3
