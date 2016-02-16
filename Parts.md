@@ -9,7 +9,7 @@ Pods will store a decent amount of electricity and have a decent sized reaction 
 
 *Ahex
 
-*Thull
+*Thex
 
 *1x1
 
@@ -34,7 +34,7 @@ Hull Sections will come in 3 lengths each and several configurations:
 
 *Ahex
 
-*Thull
+*Thex
 
 *1x1
 
@@ -57,7 +57,7 @@ Engine mounts generate electricity and can hold several engines of multiple size
 1x2.5m
 1x1.25m
 
-*Thull
+*Thex
 2x2.5m
 5x1.25m
 
@@ -81,7 +81,7 @@ Powerful new engines that produce and consume a lot of electricity. Run on a var
 *Ahex
 
 
-*Thull
+*Thex
 
 
 *1x1
@@ -112,7 +112,7 @@ Some models also store Monoprepellant, if you're into that sort of thing.
 
 *Ahex
 
-*Thull
+*Thex
 
 *1x1
 
@@ -127,7 +127,7 @@ Most aux storage units store both electric charge and monopropellant. Some also 
 
 *Ahex
 
-*Thull
+*Thex
 
 *1x1
 
