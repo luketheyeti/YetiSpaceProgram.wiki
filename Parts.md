@@ -1,5 +1,7 @@
 #Parts
 
+This is a tentative list of all parts planned for this Mod and some basic information about their functionality.
+
 ##Command pods
 
 Command pods will carry several kerbals in control of the craft and have several seats for auxilary personnel as well.
@@ -26,6 +28,7 @@ Pods will store a decent amount of electricity and have a decent sized reaction 
 Hull Sections will come in 3 lengths each and several configurations:
 -LFO
 -LF
+-Monoprop
 -Crew
 -Cargo Bay
 -Science Bay
@@ -47,7 +50,7 @@ Hull Sections will come in 3 lengths each and several configurations:
 ![](http://i.imgur.com/kk32mJF.jpg)
 
 ##Engine Mounts
-Engine mounts generate electricity and can hold several engines of multiple sizes.
+Engine mounts generate electricity from Xenon Gas and can hold several engines of multiple sizes.
 
 *Hex
 2x2.5m
@@ -120,20 +123,6 @@ Some models also store Monoprepellant, if you're into that sort of thing.
 
 *Pnt
 
-##Battery
-Most aux storage units store both electric charge and monopropellant. Some also have small cargo bays!
-
-*Hex
-
-*Ahex
-
-*Thex
-
-*1x1
-
-*2x1
-
-*Pnt
 
 ##Communication
 Several different models to be integrated with the 1.1 antenna changes.
