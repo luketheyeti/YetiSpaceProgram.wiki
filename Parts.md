@@ -9,8 +9,6 @@ Pods will store a decent amount of electricity and have a decent sized reaction 
 
 *Hex
 
-*Ahex
-
 *Thex
 
 *1x1
@@ -46,11 +44,12 @@ Hull Sections will come in 3 lengths each and several configurations:
 *Pnt
 
 ##Adaptors
+Adaptors for almost every hull combination, except ones that just seem silly or unnecessary or ugly.
 
 ![](http://i.imgur.com/kk32mJF.jpg)
 
 ##Engine Mounts
-Engine mounts generate electricity from Xenon Gas and can hold several engines of multiple sizes.
+Engine mounts hold several engines of multiple sizes and also contain a electricity generator that runs on Xenon Gas.
 
 *Hex
 2x2.5m
@@ -76,22 +75,18 @@ Engine mounts generate electricity from Xenon Gas and can hold several engines o
 1x2.5m
 
 ##Engines
-Powerful new engines that produce and consume a lot of electricity. Run on a variety of fuels at a variety of performance levels. As you can imagine, they get pretty hot.
+Powerful new engines that consume a lot of electricity along with LFO. They also contain a generator that runs on Xenon gas and produce a large amount of electricity. As you can imagine, they get pretty hot.
+Note: in the future these may be multi mode engines that run on different fuel types 
 
 *Hex
 
-
 *Ahex
-
 
 *Thex
 
-
 *1x1
 
-
 *2x1
-
 
 *Pnt
 
@@ -108,7 +103,7 @@ Just the generator without the engine mount. Relatively efficient for it's weigh
 -S2
 
 ##Control
-Giant control wheels to try and control your humongus spaceships. The giant spinning rings also act as a huge storage for electricity via kinetic energy. Neat!
+Giant control wheels to control your humongus spaceships. The giant spinning rings also act as a huge storage for electricity via kinetic energy. Neat!
 Some models also store Monoprepellant, if you're into that sort of thing.
 
 *Hex
@@ -125,7 +120,7 @@ Some models also store Monoprepellant, if you're into that sort of thing.
 
 
 ##Communication
-Several different models to be integrated with the 1.1 antenna changes.
+Several different models to eventually be integrated with the 1.2 antenna changes.
 
 -Dish
 
