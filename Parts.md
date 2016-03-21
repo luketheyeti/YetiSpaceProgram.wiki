@@ -15,6 +15,8 @@ Pods will store a decent amount of electricity and have a decent sized reaction 
 
 *2x1
 
+*2x2
+
 *Radial
 
 -Tower 1
@@ -27,9 +29,9 @@ Hull Sections will come in 3 lengths each and several configurations:
 -LFO
 -LF
 -Monoprop
--Crew
+-Crew/Science
+     Crew and science parts have combined into habitation modules. Short sections will have a crew and science module, Medium sections will add another crew module and a mess hall, Long sections will add an activity module and another crew module.
 -Cargo Bay
--Science Bay
 
 *Hex
 
@@ -40,6 +42,8 @@ Hull Sections will come in 3 lengths each and several configurations:
 *1x1
 
 *2x1
+
+*2x2
 
 *Pnt
 
@@ -103,8 +107,8 @@ Just the generator without the engine mount. Relatively efficient for it's weigh
 -S2
 
 ##Control
-Giant control wheels to control your humongus spaceships. The giant spinning rings also act as a huge storage for electricity via kinetic energy. Neat!
-Some models also store Monoprepellant, if you're into that sort of thing.
+Giant control wheels to control your humongus spaceships. The spinning rings also act as a huge storage for electricity via kinetic energy. Neat!
+Some models also store Monopropellant/LF/LFO, if you're into that sort of thing.
 
 *Hex
 
