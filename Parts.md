@@ -86,7 +86,6 @@ Engine mounts hold several engines of multiple sizes and also contain a electric
 
 ##Engines
 Powerful new engines that consume a lot of electricity along with LFO. They also contain a generator that runs on Xenon gas and produce a large amount of electricity. As you can imagine, they get pretty hot.
-Note: in the future these may be multi mode engines that run on different fuel types 
 
 *Hex
 
