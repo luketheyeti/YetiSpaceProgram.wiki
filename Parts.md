@@ -33,9 +33,9 @@ Hull Sections will come in 3 lengths each and several configurations:
 
 -Monoprop
 
--Crew/Science
+-Habitation
 
-Crew and science parts have combined into habitation modules. Short sections will have a crew and science module, Medium sections will add another crew module and a mess hall, Long sections will add an activity module and another crew module.
+Combined crew storage and mobile science lab. Medium and Long versions also have custom science experiments!
 
 -Cargo Bay
 
